@@ -1,0 +1,608 @@
+[
+  {
+    "id": "sg-acl",
+    "title": "Security groups and network ACLs",
+    "question": "Where should the policy apply and how should replies be handled?",
+    "trap": "An inbound rule may pass while the return packet fails at a subnet boundary.",
+    "options": [
+      {
+        "name": "Security group",
+        "when": "Permit a database port from instances assigned the application group.",
+        "tradeoff": "Rule sets allow flows at interfaces. Replies to tracked connections are allowed. An explicit deny rule is unavailable.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html"
+      },
+      {
+        "name": "Network ACL",
+        "when": "Deny a particular IP range across a subnet.",
+        "tradeoff": "Numbered rules are evaluated in ascending order. Replies are evaluated independently, so allow the client's return ports.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html"
+      }
+    ]
+  },
+  {
+    "id": "nat-igw",
+    "title": "NAT gateway and internet gateway",
+    "question": "Which side initiates the connection, and is the instance publicly addressed?",
+    "trap": "A public subnet route alone does not give an IPv4-only instance a reachable public address.",
+    "options": [
+      {
+        "name": "Internet gateway",
+        "when": "A publicly addressed instance must send and receive internet traffic.",
+        "tradeoff": "Attach the gateway, configure the route and check the security groups and ACLs.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html"
+      },
+      {
+        "name": "Public NAT gateway",
+        "when": "Private IPv4 clients need updates from the internet, with replies to their own connections.",
+        "tradeoff": "The private route targets NAT. The public internet path uses an IGW. Zonal and regional NAT have different placement rules.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html"
+      }
+    ]
+  },
+  {
+    "id": "nat-implementation",
+    "title": "Managed NAT and a NAT instance",
+    "question": "Who should operate translation and failover?",
+    "trap": "Using one zonal NAT gateway for all AZs couples the other AZs to that zone. Regional NAT is another mode.",
+    "options": [
+      {
+        "name": "NAT gateway",
+        "when": "Managed outbound translation with minimal host administration.",
+        "tradeoff": "Evaluate gateway hours and data processing. A security group cannot be attached to the gateway.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-comparison.html"
+      },
+      {
+        "name": "NAT instance",
+        "when": "A legacy design requires custom software on the translation host.",
+        "tradeoff": "Maintain the EC2 host, disable its source/destination check, scale it and engineer failover.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_NAT_Instance.html"
+      }
+    ]
+  },
+  {
+    "id": "connect-vpcs",
+    "title": "VPC peering, Transit Gateway and PrivateLink",
+    "question": "Do clients need whole-network routes or one private service?",
+    "trap": "Peering A\u2013B and B\u2013C does not connect A\u2013C. A service endpoint does not give clients general routes into the provider network.",
+    "options": [
+      {
+        "name": "VPC peering",
+        "when": "Two VPCs with disjoint CIDRs need direct private connectivity.",
+        "tradeoff": "Configure routes and permissions on both sides. More pairs increase mesh complexity.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html"
+      },
+      {
+        "name": "Transit Gateway",
+        "when": "Many VPCs and on-premises networks need centrally segmented routing.",
+        "tradeoff": "Route-table associations, propagations and attachments govern reachability. Include attachment and processing charges.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html"
+      },
+      {
+        "name": "PrivateLink",
+        "when": "A provider publishes a private service to consumers with potentially overlapping IP space.",
+        "tradeoff": "Clients address service endpoints. The provider must support the chosen endpoint configuration.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html"
+      }
+    ]
+  },
+  {
+    "id": "endpoints",
+    "title": "Gateway and interface endpoints",
+    "question": "Where are the clients and which service must they reach?",
+    "trap": "On-premises clients cannot borrow an S3 gateway endpoint across VPN or Direct Connect.",
+    "options": [
+      {
+        "name": "Gateway endpoint",
+        "when": "VPC clients need same-Region S3 or DynamoDB access through route tables.",
+        "tradeoff": "Associate each relevant table. The endpoint has no additional charge. Access from connected networks is restricted.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html"
+      },
+      {
+        "name": "Interface endpoint",
+        "when": "Supported services should be reachable at private interface addresses from allowed clients.",
+        "tradeoff": "Select subnets, configure DNS and security groups, and budget for endpoint hours and processing.",
+        "ref": "https://docs.aws.amazon.com/vpc/latest/privatelink/create-interface-endpoint.html"
+      }
+    ]
+  },
+  {
+    "id": "hybrid",
+    "title": "Direct Connect and Site-to-Site VPN",
+    "question": "Is dedicated capacity necessary, or can the path use internet transport?",
+    "trap": "Two virtual interfaces on the same physical circuit still share that failure domain.",
+    "options": [
+      {
+        "name": "Direct Connect",
+        "when": "Sustained traffic requires more predictable performance and a dedicated connection.",
+        "tradeoff": "Plan connectivity to a DX location or partner. Encryption and redundant physical paths are separate design choices.",
+        "ref": "https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html"
+      },
+      {
+        "name": "Site-to-Site VPN",
+        "when": "Two networks can exchange encrypted traffic across the internet, including as backup to DX.",
+        "tradeoff": "Set up both tunnels and route failover. ISP and customer-device failures still matter.",
+        "ref": "https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html"
+      }
+    ]
+  },
+  {
+    "id": "global-edge",
+    "title": "CloudFront and Global Accelerator",
+    "question": "Can objects be cached or must each connection reach a backend?",
+    "trap": "Both use edge locations. The transport accelerator cannot serve a cached object.",
+    "options": [
+      {
+        "name": "CloudFront",
+        "when": "Distribute frequently requested HTTP content or apply edge HTTP behavior.",
+        "tradeoff": "Cache keys, TTLs and origin configuration determine freshness and hit rate.",
+        "ref": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html"
+      },
+      {
+        "name": "Global Accelerator",
+        "when": "A TCP or UDP service needs stable anycast addresses and healthy regional endpoints.",
+        "tradeoff": "Traffic is forwarded to supported endpoints. Repeated object downloads still reach the backend.",
+        "ref": "https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html"
+      }
+    ]
+  },
+  {
+    "id": "load-balancing",
+    "title": "ALB, NLB and GWLB",
+    "question": "Which information should determine where the traffic goes?",
+    "trap": "HTTP path matching and transparent appliance insertion are different requirements.",
+    "options": [
+      {
+        "name": "Application Load Balancer",
+        "when": "Route /orders and /images to different HTTP target groups.",
+        "tradeoff": "Layer 7 rules examine request fields. They do not handle general UDP clients.",
+        "ref": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html"
+      },
+      {
+        "name": "Network Load Balancer",
+        "when": "Balance transport connections including TCP or UDP, with static addresses per AZ if needed.",
+        "tradeoff": "Transport routing does not inspect HTTP paths. Choose listener, target type and health checks.",
+        "ref": "https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html"
+      },
+      {
+        "name": "Gateway Load Balancer",
+        "when": "Scale a fleet of virtual network appliances inline.",
+        "tradeoff": "Place endpoints in the packet path and use GENEVE-capable appliances.",
+        "ref": "https://docs.aws.amazon.com/elasticloadbalancing/latest/gateway/introduction.html"
+      }
+    ]
+  },
+  {
+    "id": "compute",
+    "title": "EC2, Lambda and Fargate",
+    "question": "Does execution require host access, an event handler or a long-running service?",
+    "trap": "Packaging code in a container does not settle the runtime. Lambda accepts container images but retains invocation semantics.",
+    "options": [
+      {
+        "name": "EC2",
+        "when": "A workload needs OS control, special hardware or custom host software.",
+        "tradeoff": "Operate the instances, including patches, capacity and replacement.",
+        "ref": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html"
+      },
+      {
+        "name": "Lambda",
+        "when": "A short-lived event handler should scale with variable traffic.",
+        "tradeoff": "Observe the current invocation limits and concurrency settings. Keep durable state outside the execution environment.",
+        "ref": "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html"
+      },
+      {
+        "name": "Fargate",
+        "when": "Long-lived container tasks should run without maintaining EC2 hosts.",
+        "tradeoff": "Choose supported CPU and memory combinations, networking and durable storage. Local ephemeral storage follows the task lifecycle.",
+        "ref": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html"
+      }
+    ]
+  },
+  {
+    "id": "containers",
+    "title": "ECS and EKS",
+    "question": "Does the platform require Kubernetes APIs, tools or existing manifests?",
+    "trap": "Fargate supplies compute. It does not choose an orchestrator for you.",
+    "options": [
+      {
+        "name": "ECS",
+        "when": "A team wants AWS-native task definitions and service scheduling.",
+        "tradeoff": "Adopt ECS task and service semantics. Kubernetes manifests need adaptation.",
+        "ref": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html"
+      },
+      {
+        "name": "EKS",
+        "when": "Existing Kubernetes operators or manifests are a hard requirement.",
+        "tradeoff": "AWS operates the control plane. Workload configuration, add-ons and chosen node options still need attention.",
+        "ref": "https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html"
+      }
+    ]
+  },
+  {
+    "id": "storage",
+    "title": "EBS, EFS, S3 and FSx",
+    "question": "Does the program expect a disk, shared file paths, a specialized filesystem or an object API?",
+    "trap": "Data volume alone does not determine the correct storage protocol.",
+    "options": [
+      {
+        "name": "EBS",
+        "when": "An EC2 application expects persistent block storage and controls its filesystem.",
+        "tradeoff": "An EBS volume belongs to one AZ. Multi-Attach has restrictions and requires coordinated writers.",
+        "ref": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html"
+      },
+      {
+        "name": "EFS",
+        "when": "Linux clients need concurrent NFS access to shared files.",
+        "tradeoff": "Choose Regional or One Zone storage according to the failure model. Throughput, operations and tier affect spend.",
+        "ref": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html"
+      },
+      {
+        "name": "S3",
+        "when": "Applications read or write objects by key for archives, assets or a lake.",
+        "tradeoff": "Object operations differ from POSIX semantics. Include requests, transfers and retrievals in the cost model.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html"
+      },
+      {
+        "name": "FSx",
+        "when": "The workload needs Windows SMB and AD, Lustre, ONTAP or OpenZFS behavior.",
+        "tradeoff": "Choose the filesystem family first. Its protocol and availability options constrain the design.",
+        "ref": "https://aws.amazon.com/fsx/"
+      }
+    ]
+  },
+  {
+    "id": "s3-classes",
+    "title": "S3 storage classes",
+    "question": "What is the read deadline, how predictable is access and can an AZ copy be lost?",
+    "trap": "A low storage rate can lose its advantage after requests, minimum durations, object-size billing and retrievals.",
+    "options": [
+      {
+        "name": "Standard",
+        "when": "Frequent reads and multi-AZ resilience are required.",
+        "tradeoff": "Higher storage prices can suit frequent access or short object lifetimes.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html"
+      },
+      {
+        "name": "Standard-IA",
+        "when": "Long-lived infrequently read objects require immediate access and multi-AZ resilience.",
+        "tradeoff": "Consider retrieval fees and minimum billed sizes and durations.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html"
+      },
+      {
+        "name": "One Zone-IA",
+        "when": "Rarely read objects can be reconstructed elsewhere and need immediate reads.",
+        "tradeoff": "Loss of the AZ can lose the copy. Quantify recovery time and regeneration cost.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html"
+      },
+      {
+        "name": "Intelligent-Tiering",
+        "when": "Access changes unpredictably and eligible objects should move automatically.",
+        "tradeoff": "Check monitoring charges, object size eligibility and restore behavior for optional archive tiers.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/intelligent-tiering-overview.html"
+      },
+      {
+        "name": "Glacier Instant Retrieval",
+        "when": "Objects are rarely read but retrieval must begin immediately.",
+        "tradeoff": "Retrieval fees and minimum duration affect savings.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html"
+      },
+      {
+        "name": "Glacier Flexible Retrieval",
+        "when": "Recovery can wait for an asynchronous restore with a choice of retrieval speeds.",
+        "tradeoff": "Restores make temporary accessible copies. Include restore cost and duration in drills.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/restoring-objects.html"
+      },
+      {
+        "name": "Glacier Deep Archive",
+        "when": "Data is retained for a long time and can tolerate long asynchronous retrieval.",
+        "tradeoff": "Budget hours for a restore and check the requirements of the selected tier.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/restoring-objects.html"
+      },
+      {
+        "name": "Express One Zone",
+        "when": "Frequent object I/O requires low latency inside one selected AZ.",
+        "tradeoff": "The directory bucket's feature set and single-AZ failure boundary differ from multi-AZ classes.",
+        "ref": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/directory-bucket-high-performance.html"
+      }
+    ]
+  },
+  {
+    "id": "rds-availability",
+    "title": "RDS Multi-AZ and read replicas",
+    "question": "Is the immediate requirement failover, read scaling or both?",
+    "trap": "Multi-AZ instance and Multi-AZ cluster deployments have different standby read capabilities.",
+    "options": [
+      {
+        "name": "Multi-AZ DB instance",
+        "when": "An existing primary needs a synchronous standby and automatic failover.",
+        "tradeoff": "The single standby does not serve application reads. Clients must reconnect after failover.",
+        "ref": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZSingleStandby.html"
+      },
+      {
+        "name": "Multi-AZ DB cluster",
+        "when": "A supported engine needs readable instances and managed failover across three AZs.",
+        "tradeoff": "One writer and two readable instances are provisioned. Check engine, Region and capacity costs.",
+        "ref": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/multi-az-db-clusters-concepts.html"
+      },
+      {
+        "name": "Read replica",
+        "when": "Move reporting reads off the primary when lag is acceptable.",
+        "tradeoff": "Typical RDS read replicas use asynchronous replication. Route reads explicitly and plan for stale data or promotion.",
+        "ref": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html"
+      }
+    ]
+  },
+  {
+    "id": "database",
+    "title": "RDS, Aurora and DynamoDB",
+    "question": "Which query model and compatibility constraints are fixed?",
+    "trap": "Aurora is a relational engine in the RDS family. High traffic need not imply a key-value workload.",
+    "options": [
+      {
+        "name": "RDS",
+        "when": "A packaged application requires an RDS-supported relational engine.",
+        "tradeoff": "Size instances and connections, tune queries, and check engine-specific features.",
+        "ref": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html"
+      },
+      {
+        "name": "Aurora",
+        "when": "A MySQL- or PostgreSQL-compatible app needs distributed cluster storage and reader endpoints.",
+        "tradeoff": "Validate compatibility, cluster pricing and consistency. Writes normally target the writer.",
+        "ref": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html"
+      },
+      {
+        "name": "DynamoDB",
+        "when": "Known key-based access patterns need low latency at scale.",
+        "tradeoff": "Choose keys and indexes that distribute traffic. Table scans for individual items perform poorly.",
+        "ref": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html"
+      }
+    ]
+  },
+  {
+    "id": "caching",
+    "title": "DAX and ElastiCache",
+    "question": "Is the goal to accelerate DynamoDB API reads or to cache application-defined values?",
+    "trap": "A strongly consistent read passes through DAX rather than receiving cached data.",
+    "options": [
+      {
+        "name": "DynamoDB Accelerator (DAX)",
+        "when": "Repeated eventually consistent DynamoDB reads need very low latency through a compatible client.",
+        "tradeoff": "Account for cluster cost, TTL, stale entries and operations that bypass the cache.",
+        "ref": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DAX.html"
+      },
+      {
+        "name": "ElastiCache",
+        "when": "The app manages sessions, rankings or cached values from different data sources.",
+        "tradeoff": "Define keys, TTL, invalidation and cache-miss behavior in the application.",
+        "ref": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html"
+      }
+    ]
+  },
+  {
+    "id": "messaging",
+    "title": "SQS, SNS, EventBridge and Kinesis",
+    "question": "Is a record a work item, a notification, a matching event or replayable history?",
+    "trap": "Independent backlogs need separate queues. Many competing workers on one queue do not each receive the same message.",
+    "options": [
+      {
+        "name": "SQS",
+        "when": "Workers pull jobs, process each and remove successes from the queue.",
+        "tradeoff": "Visibility can expire. Implement idempotent consumers and a policy for repeated failures.",
+        "ref": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
+      },
+      {
+        "name": "SNS",
+        "when": "Several independent subscribers should receive a published notification.",
+        "tradeoff": "Choose subscriptions, filters and retry behavior. Pair with SQS to buffer a slow consumer.",
+        "ref": "https://docs.aws.amazon.com/sns/latest/dg/welcome.html"
+      },
+      {
+        "name": "EventBridge",
+        "when": "Route partner, application or AWS events by matching fields.",
+        "tradeoff": "Specify patterns, target retries and an archive if retrospective replay is needed.",
+        "ref": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html"
+      },
+      {
+        "name": "Kinesis Data Streams",
+        "when": "Independent applications must replay retained records in shard order.",
+        "tradeoff": "Consumers track their own positions. Choose retention, partition keys and capacity deliberately.",
+        "ref": "https://docs.aws.amazon.com/streams/latest/dev/introduction.html"
+      }
+    ]
+  },
+  {
+    "id": "stream-platform",
+    "title": "Kinesis and MSK",
+    "question": "Must existing Kafka clients and connectors continue working?",
+    "trap": "Both retain streams for independent readers. Protocol compatibility is often decisive.",
+    "options": [
+      {
+        "name": "Kinesis Data Streams",
+        "when": "AWS-native applications need independent stream consumers and replay.",
+        "tradeoff": "Use Kinesis APIs and distribute load across partition keys.",
+        "ref": "https://docs.aws.amazon.com/streams/latest/dev/introduction.html"
+      },
+      {
+        "name": "Amazon MSK",
+        "when": "Existing Kafka producers, connectors and consumers must use Kafka-compatible brokers.",
+        "tradeoff": "Plan topics, partitions, access and retention. The deployment model affects capacity ownership and price.",
+        "ref": "https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html"
+      }
+    ]
+  },
+  {
+    "id": "analytics",
+    "title": "Athena, Redshift and EMR",
+    "question": "Does the team need ad hoc SQL, a tuned warehouse or a distributed framework?",
+    "trap": "All can work with lake data. Select for the required software and query pattern.",
+    "options": [
+      {
+        "name": "Athena",
+        "when": "Occasional SQL queries target data already in S3.",
+        "tradeoff": "Columnar formats, file sizes and partition pruning influence scanned bytes and on-demand costs.",
+        "ref": "https://docs.aws.amazon.com/athena/latest/ug/what-is.html"
+      },
+      {
+        "name": "Redshift",
+        "when": "Repeated complex analytical joins and concurrent reporting require a data warehouse.",
+        "tradeoff": "Choose provisioned or serverless capacity. Tune layout and workloads as appropriate.",
+        "ref": "https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html"
+      },
+      {
+        "name": "EMR",
+        "when": "Engineers need Spark or other supported distributed frameworks for custom jobs.",
+        "tradeoff": "Select an execution model and tune resources and jobs. Simple interactive SQL may need less setup in Athena.",
+        "ref": "https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html"
+      }
+    ]
+  },
+  {
+    "id": "hybrid-storage",
+    "title": "Storage Gateway, DataSync and Snow Family",
+    "question": "Is this a continuing storage interface, a copy operation or physical transfer?",
+    "trap": "A completed DataSync job provides no persistent storage gateway. Check customer eligibility before suggesting a Snow device.",
+    "options": [
+      {
+        "name": "Storage Gateway",
+        "when": "On-premises applications need a continuing file, volume or tape interface backed by AWS storage.",
+        "tradeoff": "Match the gateway flavor, cache and connectivity to the application.",
+        "ref": "https://aws.amazon.com/storagegateway/"
+      },
+      {
+        "name": "DataSync",
+        "when": "Copy data online between supported locations once or on a schedule with verification.",
+        "tradeoff": "Measure network capacity and determine agent requirements for that source and destination.",
+        "ref": "https://docs.aws.amazon.com/datasync/latest/userguide/what-is-datasync.html"
+      },
+      {
+        "name": "Snowball Edge",
+        "when": "An eligible existing customer needs physical shipment or disconnected edge compute.",
+        "tradeoff": "New customers cannot order Snow Family devices. Consider DataSync, Data Transfer Terminal or partner options.",
+        "ref": "https://docs.aws.amazon.com/snowball/latest/developer-guide/snowball-edge-availability-change.html"
+      }
+    ]
+  },
+  {
+    "id": "observability",
+    "title": "CloudWatch, CloudTrail and Config",
+    "question": "Are you investigating performance, a caller or configuration history?",
+    "trap": "An incident may use all three to link symptoms to an actor and the resulting state.",
+    "options": [
+      {
+        "name": "CloudWatch",
+        "when": "Investigate application logs and metrics or alarm on a latency threshold.",
+        "tradeoff": "Publish the relevant data and set thresholds. AWS API identity history comes from separate audit events.",
+        "ref": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html"
+      },
+      {
+        "name": "CloudTrail",
+        "when": "Identify which principal made a recorded API call and when.",
+        "tradeoff": "Check the event category and recording configuration, particularly for data events.",
+        "ref": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html"
+      },
+      {
+        "name": "AWS Config",
+        "when": "Track supported resources and evaluate their configurations against rules.",
+        "tradeoff": "Configure the recorder and rules. Evaluation is separate from pre-request IAM authorization.",
+        "ref": "https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html"
+      }
+    ]
+  },
+  {
+    "id": "key-services",
+    "title": "KMS and CloudHSM",
+    "question": "Must the client use dedicated HSMs or is integrated service key management sufficient?",
+    "trap": "KMS supports a CloudHSM-backed custom key store. Clarify the required client interface and administration boundary.",
+    "options": [
+      {
+        "name": "AWS KMS",
+        "when": "AWS services need encryption with policies, grants and audit records.",
+        "tradeoff": "Applications interact with KMS APIs, supported algorithms and quotas.",
+        "ref": "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+      },
+      {
+        "name": "CloudHSM",
+        "when": "A workload needs dedicated hardware, HSM users or standard cryptographic interfaces.",
+        "tradeoff": "Manage HSM users, redundancy and backups and budget for HSM hours.",
+        "ref": "https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html"
+      }
+    ]
+  },
+  {
+    "id": "configuration",
+    "title": "Secrets Manager and Parameter Store",
+    "question": "Does the credential require target-aware rotation or a configuration hierarchy?",
+    "trap": "Replacing stored ciphertext does not change a database password. A rotation process must update the target and let clients refresh.",
+    "options": [
+      {
+        "name": "Secrets Manager",
+        "when": "A database password or API credential needs a rotation workflow.",
+        "tradeoff": "Use supported managed rotation or a rotation function. Check target permissions and cached credential refresh.",
+        "ref": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html"
+      },
+      {
+        "name": "Parameter Store",
+        "when": "Applications read hierarchical configuration and occasional protected values.",
+        "tradeoff": "SecureString uses KMS. Parameter policies and versioning alone do not rotate database credentials.",
+        "ref": "https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html"
+      }
+    ]
+  },
+  {
+    "id": "perimeter",
+    "title": "WAF, Shield and Network Firewall",
+    "question": "Which traffic or threat is being controlled?",
+    "trap": "HTTP filtering, DDoS defense and inline VPC inspection can coexist.",
+    "options": [
+      {
+        "name": "WAF",
+        "when": "A supported web endpoint needs HTTP request filters, managed rules or rate-based rules.",
+        "tradeoff": "Associate a web ACL with the resource and tune false positives. Unrelated network traffic does not traverse that ACL.",
+        "ref": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+      },
+      {
+        "name": "Shield",
+        "when": "A workload needs distributed denial-of-service protection.",
+        "tradeoff": "Check Standard versus Advanced, protected resources and cost. Application-level access policies remain separate.",
+        "ref": "https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html"
+      },
+      {
+        "name": "Network Firewall",
+        "when": "A VPC needs centralized stateful or stateless inspection on routed paths.",
+        "tradeoff": "Routes must send the flows through firewall endpoints and preserve required return-path symmetry.",
+        "ref": "https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html"
+      }
+    ]
+  },
+  {
+    "id": "disaster-recovery",
+    "title": "Four disaster recovery strategies",
+    "question": "How much downtime and data loss can the business accept?",
+    "trap": "Strategy names do not guarantee RPO or RTO. Test recovery throughput, dependency health and capacity.",
+    "options": [
+      {
+        "name": "Backup and restore",
+        "when": "Longer downtime is tolerable and idle recovery infrastructure should be minimal.",
+        "tradeoff": "Provision the environment and restore after failure. Test with a realistically sized backup.",
+        "ref": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html"
+      },
+      {
+        "name": "Pilot light",
+        "when": "Critical data and core components must be ready, with missing tiers created on failover.",
+        "tradeoff": "Provisioning and starting the missing tiers contribute to downtime.",
+        "ref": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html"
+      },
+      {
+        "name": "Warm standby",
+        "when": "A reduced but working environment must be able to serve traffic immediately at limited capacity.",
+        "tradeoff": "Budget for the running stack and check available scale-up capacity in the recovery Region.",
+        "ref": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html"
+      },
+      {
+        "name": "Multi-site active-active",
+        "when": "Multiple Regions must handle normal user traffic.",
+        "tradeoff": "Engineer conflict resolution, consistency, routing and regional dependency independence.",
+        "ref": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html"
+      }
+    ]
+  }
+]

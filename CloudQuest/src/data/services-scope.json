@@ -1,0 +1,597 @@
+[
+  {
+    "category": "Analytics",
+    "name": "Amazon Athena",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "AWS Data Exchange",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "AWS Data Pipeline",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "Amazon EMR",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "AWS Glue",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "Amazon Kinesis",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "AWS Lake Formation",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "Amazon Managed Streaming for Apache Kafka (Amazon MSK)",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "Amazon OpenSearch Service",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "Amazon Quick",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Analytics",
+    "name": "Amazon Redshift",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Application Integration",
+    "name": "Amazon AppFlow",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Application Integration",
+    "name": "Amazon EventBridge",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Application Integration",
+    "name": "Amazon MQ",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Application Integration",
+    "name": "Amazon SNS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Application Integration",
+    "name": "Amazon SQS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Application Integration",
+    "name": "AWS Step Functions",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "AWS Cost Management",
+    "name": "AWS Budgets",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "AWS Cost Management",
+    "name": "AWS Cost and Usage Report",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "AWS Cost Management",
+    "name": "AWS Cost Explorer",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "AWS Cost Management",
+    "name": "Savings Plans",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Compute",
+    "name": "AWS Batch",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Compute",
+    "name": "Amazon EC2",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Compute",
+    "name": "Amazon EC2 Auto Scaling",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Compute",
+    "name": "AWS Elastic Beanstalk",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Compute",
+    "name": "AWS Outposts",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Compute",
+    "name": "AWS Serverless Application Repository",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Compute",
+    "name": "VMware Cloud on AWS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Compute",
+    "name": "AWS Wavelength",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Containers",
+    "name": "Amazon ECR",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Containers",
+    "name": "Amazon ECS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Containers",
+    "name": "Amazon ECS Anywhere",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Containers",
+    "name": "Amazon EKS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Containers",
+    "name": "Amazon EKS Anywhere",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Containers",
+    "name": "Amazon EKS Distro",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon Aurora",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon Aurora Serverless",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon DocumentDB",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon DynamoDB",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon ElastiCache",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon Keyspaces",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon Neptune",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon RDS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Database",
+    "name": "Amazon Redshift",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Developer Tools",
+    "name": "AWS X-Ray",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Front-End Web and Mobile",
+    "name": "AWS Amplify",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Front-End Web and Mobile",
+    "name": "Amazon API Gateway",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Front-End Web and Mobile",
+    "name": "AWS Device Farm",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Machine Learning",
+    "name": "Amazon Comprehend",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Machine Learning",
+    "name": "Amazon Lex",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Machine Learning",
+    "name": "Amazon Polly",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Machine Learning",
+    "name": "Amazon Rekognition",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Machine Learning",
+    "name": "Amazon SageMaker AI",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Machine Learning",
+    "name": "Amazon Textract",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Machine Learning",
+    "name": "Amazon Transcribe",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Machine Learning",
+    "name": "Amazon Translate",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Auto Scaling",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS CLI",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS CloudFormation",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS CloudTrail",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "Amazon CloudWatch",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Compute Optimizer",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Config",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Control Tower",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Health Dashboard",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS License Manager",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "Amazon Managed Grafana",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "Amazon Managed Service for Prometheus",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Management Console",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Organizations",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Proton",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Service Catalog",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Systems Manager",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Management and Governance",
+    "name": "AWS Well-Architected Tool",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Media Services",
+    "name": "Amazon Kinesis Video Streams",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Migration and Transfer",
+    "name": "AWS Application Discovery Service",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Migration and Transfer",
+    "name": "AWS Application Migration Service",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Migration and Transfer",
+    "name": "AWS DataSync",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Migration and Transfer",
+    "name": "AWS DMS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Migration and Transfer",
+    "name": "AWS Snow Family",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Migration and Transfer",
+    "name": "AWS Transfer Family",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "AWS Client VPN",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "Amazon CloudFront",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "AWS Direct Connect",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "Elastic Load Balancing (ELB)",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "AWS Global Accelerator",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "AWS PrivateLink",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "Amazon Route 53",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "AWS Site-to-Site VPN",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "AWS Transit Gateway",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Networking and Content Delivery",
+    "name": "Amazon VPC",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Artifact",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Certificate Manager (ACM)",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS CloudHSM",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "Amazon Cognito",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "Amazon Detective",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Directory Service",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Firewall Manager",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "Amazon GuardDuty",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS IAM Identity Center",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "Amazon Inspector",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS KMS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "Amazon Macie",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Network Firewall",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Resource Access Manager (AWS RAM)",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Secrets Manager",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Security Hub",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS Shield",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "AWS WAF",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Security, Identity, and Compliance",
+    "name": "IAM",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Serverless",
+    "name": "AWS Fargate",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Serverless",
+    "name": "AWS Lambda",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Storage",
+    "name": "AWS Backup",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Storage",
+    "name": "Amazon EBS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Storage",
+    "name": "Amazon EFS",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Storage",
+    "name": "Amazon FSx (for all types)",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Storage",
+    "name": "Amazon S3",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Storage",
+    "name": "Amazon S3 Glacier",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  },
+  {
+    "category": "Storage",
+    "name": "AWS Storage Gateway",
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-in-scope-services.html"
+  }
+]

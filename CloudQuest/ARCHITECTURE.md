@@ -1,0 +1,5 @@
+# Application architecture
+Browser-native JavaScript modules, HTML and CSS run from a static origin. app.js loads JSON, indexes lessons and questions, dispatches hash routes, and handles navigation and activity time. ui.js owns shared rendering helpers and local storage. core.js contains pure scoring, planning primitives and schema migration. network.js evaluates packet paths. architecture.js evaluates directed component graphs. Other modules implement their corresponding screens.
+The Node server serves local static files. The build copies assets and emits a content-versioned offline service worker. Web hosting needs HTTPS for offline caching. External AWS references require internet access. Search and CloudMentor retrieve local content. Settings exports a versioned JSON backup. Study on one tab at a time to avoid concurrent local-storage writes.
+
+The Node server also provides same-origin /api/session, /api/register, /api/login and /api/logout endpoints, with SQLite stored outside the public asset tree. Static exports contain only the guest frontend.

@@ -1,0 +1,178 @@
+[
+  {
+    "task": "1.1",
+    "title": "Control identity and access to AWS resources",
+    "keywords": [
+      "IAM",
+      "role",
+      "federation",
+      "Identity Center",
+      "SCP",
+      "least privilege"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain1.html"
+  },
+  {
+    "task": "1.2",
+    "title": "Protect applications and their network paths",
+    "keywords": [
+      "security group",
+      "NACL",
+      "Cognito",
+      "Secrets Manager",
+      "WAF",
+      "VPN"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain1.html"
+  },
+  {
+    "task": "1.3",
+    "title": "Protect, retain and recover data",
+    "keywords": [
+      "KMS",
+      "encryption",
+      "TLS",
+      "backup",
+      "Object Lock",
+      "ACM"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain1.html"
+  },
+  {
+    "task": "2.1",
+    "title": "Decouple components and scale them independently",
+    "keywords": [
+      "SQS",
+      "SNS",
+      "EventBridge",
+      "stateless",
+      "Auto Scaling",
+      "Step Functions"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain2.html"
+  },
+  {
+    "task": "2.2",
+    "title": "Keep services available through failures",
+    "keywords": [
+      "Multi-AZ",
+      "failover",
+      "RPO",
+      "RTO",
+      "warm standby",
+      "Route 53"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain2.html"
+  },
+  {
+    "task": "3.1",
+    "title": "Match storage throughput and growth to an access pattern",
+    "keywords": [
+      "EBS",
+      "EFS",
+      "FSx",
+      "S3",
+      "IOPS",
+      "throughput"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain3.html"
+  },
+  {
+    "task": "3.2",
+    "title": "Scale the right compute resource with demand",
+    "keywords": [
+      "EC2",
+      "Lambda",
+      "ECS",
+      "Fargate",
+      "Auto Scaling",
+      "Batch"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain3.html"
+  },
+  {
+    "task": "3.3",
+    "title": "Design database access paths for performance",
+    "keywords": [
+      "DynamoDB",
+      "Aurora",
+      "read replica",
+      "ElastiCache",
+      "RDS Proxy"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain3.html"
+  },
+  {
+    "task": "3.4",
+    "title": "Build a network that meets latency and capacity needs",
+    "keywords": [
+      "CloudFront",
+      "Global Accelerator",
+      "Transit Gateway",
+      "Direct Connect",
+      "load balancer"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain3.html"
+  },
+  {
+    "task": "3.5",
+    "title": "Ingest, transform and analyze data at the required rate",
+    "keywords": [
+      "Kinesis",
+      "Data Firehose",
+      "Glue",
+      "Parquet",
+      "DataSync",
+      "Athena"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain3.html"
+  },
+  {
+    "task": "4.1",
+    "title": "Choose storage and lifecycle rules within budget",
+    "keywords": [
+      "storage class",
+      "lifecycle",
+      "Storage Gateway",
+      "Requester Pays",
+      "DataSync"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain4.html"
+  },
+  {
+    "task": "4.2",
+    "title": "Buy and scale compute economically",
+    "keywords": [
+      "Savings Plans",
+      "Spot",
+      "Reserved Instances",
+      "rightsize",
+      "serverless"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain4.html"
+  },
+  {
+    "task": "4.3",
+    "title": "Control the cost of database capacity and retention",
+    "keywords": [
+      "DynamoDB capacity",
+      "read replica",
+      "backup retention",
+      "Aurora Serverless",
+      "cache"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain4.html"
+  },
+  {
+    "task": "4.4",
+    "title": "Reduce network costs within connectivity requirements",
+    "keywords": [
+      "NAT",
+      "gateway endpoint",
+      "data transfer",
+      "Availability Zone",
+      "edge cache"
+    ],
+    "ref": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain4.html"
+  }
+]

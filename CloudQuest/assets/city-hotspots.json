@@ -1,0 +1,82 @@
+[
+  {
+    "id": "district-1",
+    "name": "Compute District",
+    "x": 216,
+    "y": 106,
+    "leftPercent": 25.41,
+    "topPercent": 26.5
+  },
+  {
+    "id": "district-2",
+    "name": "Networking District",
+    "x": 371,
+    "y": 70,
+    "leftPercent": 43.65,
+    "topPercent": 17.5
+  },
+  {
+    "id": "district-3",
+    "name": "Storage District",
+    "x": 542,
+    "y": 102,
+    "leftPercent": 63.76,
+    "topPercent": 25.5
+  },
+  {
+    "id": "district-4",
+    "name": "Database District",
+    "x": 700,
+    "y": 149,
+    "leftPercent": 82.35,
+    "topPercent": 37.25
+  },
+  {
+    "id": "district-5",
+    "name": "Security Headquarters",
+    "x": 138,
+    "y": 188,
+    "leftPercent": 16.24,
+    "topPercent": 47.0
+  },
+  {
+    "id": "district-6",
+    "name": "Serverless Factory",
+    "x": 324,
+    "y": 167,
+    "leftPercent": 38.12,
+    "topPercent": 41.75
+  },
+  {
+    "id": "district-7",
+    "name": "Analytics Laboratory",
+    "x": 514,
+    "y": 183,
+    "leftPercent": 60.47,
+    "topPercent": 45.75
+  },
+  {
+    "id": "district-8",
+    "name": "Disaster Recovery Centre",
+    "x": 655,
+    "y": 241,
+    "leftPercent": 77.06,
+    "topPercent": 60.25
+  },
+  {
+    "id": "district-9",
+    "name": "Cloud Operations Centre",
+    "x": 268,
+    "y": 260,
+    "leftPercent": 31.53,
+    "topPercent": 65.0
+  },
+  {
+    "id": "district-10",
+    "name": "Examination Arena",
+    "x": 444,
+    "y": 284,
+    "leftPercent": 52.24,
+    "topPercent": 71.0
+  }
+]

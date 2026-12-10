@@ -1,0 +1,1464 @@
+[
+  {
+    "from": 1,
+    "to": 9,
+    "topic": "Course organization",
+    "module": 0,
+    "keywords": [
+      "course rights",
+      "introduction"
+    ],
+    "note": "Administrative or orientation material."
+  },
+  {
+    "from": 10,
+    "to": 11,
+    "topic": "Cloud foundations",
+    "module": 1,
+    "keywords": [
+      "AWS",
+      "managed services"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 12,
+    "to": 13,
+    "topic": "Course logistics",
+    "module": 0,
+    "keywords": [
+      "orientation"
+    ],
+    "note": "Administrative or orientation material."
+  },
+  {
+    "from": 14,
+    "to": 23,
+    "topic": "Global infrastructure",
+    "module": 1,
+    "keywords": [
+      "Region",
+      "Availability Zone",
+      "edge location",
+      "latency",
+      "data residency"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 24,
+    "to": 32,
+    "topic": "Identity and permissions",
+    "module": 2,
+    "keywords": [
+      "IAM",
+      "group",
+      "policy",
+      "MFA",
+      "least privilege"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 33,
+    "to": 40,
+    "topic": "Programmatic access",
+    "module": 2,
+    "keywords": [
+      "CLI",
+      "SDK",
+      "role",
+      "credential report"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 41,
+    "to": 51,
+    "topic": "Launching and sizing instances",
+    "module": 3,
+    "keywords": [
+      "EC2",
+      "user data",
+      "instance family"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 52,
+    "to": 57,
+    "topic": "Instance firewalls",
+    "module": 4,
+    "keywords": [
+      "security group",
+      "port",
+      "security group reference"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 58,
+    "to": 63,
+    "topic": "Instance access",
+    "module": 3,
+    "keywords": [
+      "SSH",
+      "EC2 Instance Connect"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 64,
+    "to": 73,
+    "topic": "Paying for capacity",
+    "module": 13,
+    "keywords": [
+      "On-Demand",
+      "Reserved Instances",
+      "Savings Plans",
+      "Spot",
+      "Dedicated Hosts",
+      "Capacity Reservations"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 74,
+    "to": 77,
+    "topic": "Interruptible fleets",
+    "module": 13,
+    "keywords": [
+      "Spot Fleet",
+      "Spot request",
+      "interruption"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 78,
+    "to": 84,
+    "topic": "Address scope",
+    "module": 4,
+    "keywords": [
+      "IPv4",
+      "Elastic IP",
+      "public IPv4"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 85,
+    "to": 92,
+    "topic": "Placement and hibernation",
+    "module": 3,
+    "keywords": [
+      "cluster placement",
+      "spread placement",
+      "partition placement",
+      "ENI",
+      "hibernation"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 93,
+    "to": 99,
+    "topic": "Block storage lifecycle",
+    "module": 5,
+    "keywords": [
+      "EBS",
+      "snapshot",
+      "delete on termination"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 100,
+    "to": 101,
+    "topic": "Machine images",
+    "module": 3,
+    "keywords": [
+      "AMI",
+      "launch template"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 102,
+    "to": 109,
+    "topic": "Local and persistent block I/O",
+    "module": 5,
+    "keywords": [
+      "instance store",
+      "IOPS",
+      "gp3",
+      "io2",
+      "HDD",
+      "Multi-Attach"
+    ],
+    "note": "Page 103 includes a local instance-store performance table. Historical IOPS figures are not reproduced."
+  },
+  {
+    "from": 110,
+    "to": 117,
+    "topic": "Encrypted volumes and shared files",
+    "module": 5,
+    "keywords": [
+      "EBS encryption",
+      "EFS",
+      "NFS",
+      "throughput",
+      "storage class"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 118,
+    "to": 123,
+    "topic": "Scaling and failure isolation",
+    "module": 1,
+    "keywords": [
+      "vertical scaling",
+      "horizontal scaling",
+      "high availability"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 124,
+    "to": 130,
+    "topic": "Load distribution and health",
+    "module": 3,
+    "keywords": [
+      "Elastic Load Balancing",
+      "health check",
+      "Classic Load Balancer"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 131,
+    "to": 141,
+    "topic": "Balancer families",
+    "module": 3,
+    "keywords": [
+      "ALB",
+      "NLB",
+      "GWLB",
+      "target group",
+      "path routing"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 142,
+    "to": 150,
+    "topic": "Load balancer connections",
+    "module": 3,
+    "keywords": [
+      "session affinity",
+      "cross-zone",
+      "SNI",
+      "TLS",
+      "deregistration delay"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 151,
+    "to": 159,
+    "topic": "Elastic fleets",
+    "module": 3,
+    "keywords": [
+      "Auto Scaling group",
+      "scaling policy",
+      "target tracking",
+      "cooldown"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 160,
+    "to": 169,
+    "topic": "Managed relational operations",
+    "module": 6,
+    "keywords": [
+      "RDS",
+      "storage autoscaling",
+      "read replica",
+      "Multi-AZ",
+      "RDS Custom"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 170,
+    "to": 179,
+    "topic": "Managed relational clusters",
+    "module": 6,
+    "keywords": [
+      "Aurora",
+      "reader endpoint",
+      "Aurora Serverless",
+      "Global Database",
+      "Babelfish"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 180,
+    "to": 185,
+    "topic": "Database recovery and pooling",
+    "module": 6,
+    "keywords": [
+      "backup",
+      "point-in-time recovery",
+      "clone",
+      "RDS Proxy"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 186,
+    "to": 192,
+    "topic": "Caching strategies",
+    "module": 6,
+    "keywords": [
+      "ElastiCache",
+      "Redis OSS",
+      "Memcached",
+      "cache-aside"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 193,
+    "to": 205,
+    "topic": "DNS records and lookup",
+    "module": 11,
+    "keywords": [
+      "Route 53",
+      "hosted zone",
+      "TTL",
+      "alias",
+      "CNAME"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 206,
+    "to": 220,
+    "topic": "DNS routing and health",
+    "module": 11,
+    "keywords": [
+      "weighted",
+      "latency",
+      "health check",
+      "failover",
+      "geolocation",
+      "geoproximity",
+      "IP-based",
+      "multivalue"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 221,
+    "to": 226,
+    "topic": "Delegation and hybrid DNS",
+    "module": 4,
+    "keywords": [
+      "registrar",
+      "Route 53 Resolver",
+      "inbound endpoint",
+      "outbound endpoint"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 227,
+    "to": 239,
+    "topic": "Stateless web applications",
+    "module": 3,
+    "keywords": [
+      "Auto Scaling group",
+      "ALB",
+      "Availability Zone"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 240,
+    "to": 250,
+    "topic": "Externalized session state",
+    "module": 6,
+    "keywords": [
+      "session store",
+      "read replica",
+      "ElastiCache"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 251,
+    "to": 257,
+    "topic": "Shared web content",
+    "module": 5,
+    "keywords": [
+      "EFS",
+      "RDS",
+      "shared file system"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 258,
+    "to": 266,
+    "topic": "Provisioning application tiers",
+    "module": 3,
+    "keywords": [
+      "AMI",
+      "bootstrap",
+      "Elastic Beanstalk",
+      "web tier",
+      "worker tier"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 267,
+    "to": 280,
+    "topic": "Object storage and access",
+    "module": 5,
+    "keywords": [
+      "S3",
+      "bucket policy",
+      "Block Public Access",
+      "static website"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 281,
+    "to": 283,
+    "topic": "Object history and replication",
+    "module": 5,
+    "keywords": [
+      "versioning",
+      "CRR",
+      "SRR"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 284,
+    "to": 292,
+    "topic": "Choosing storage classes",
+    "module": 5,
+    "keywords": [
+      "Standard-IA",
+      "One Zone-IA",
+      "Intelligent-Tiering",
+      "Glacier",
+      "Express One Zone"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 293,
+    "to": 299,
+    "topic": "Managing object lifecycles",
+    "module": 5,
+    "keywords": [
+      "lifecycle",
+      "storage class analysis",
+      "Requester Pays"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 300,
+    "to": 312,
+    "topic": "S3 events and operations",
+    "module": 5,
+    "keywords": [
+      "event notification",
+      "multipart upload",
+      "Transfer Acceleration",
+      "byte range",
+      "Batch Operations",
+      "Storage Lens"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 313,
+    "to": 322,
+    "topic": "Object encryption",
+    "module": 5,
+    "keywords": [
+      "SSE-S3",
+      "SSE-KMS",
+      "SSE-C",
+      "client-side encryption",
+      "TLS"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 323,
+    "to": 334,
+    "topic": "Delegation and retention",
+    "module": 5,
+    "keywords": [
+      "CORS",
+      "MFA Delete",
+      "access logging",
+      "presigned URL",
+      "Object Lock",
+      "Vault Lock",
+      "access point",
+      "Object Lambda"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 335,
+    "to": 344,
+    "topic": "Edge delivery and origin protection",
+    "module": 11,
+    "keywords": [
+      "CloudFront",
+      "OAC",
+      "invalidation",
+      "geo restriction",
+      "VPC origin"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 345,
+    "to": 349,
+    "topic": "Accelerated global traffic",
+    "module": 11,
+    "keywords": [
+      "Global Accelerator",
+      "anycast",
+      "CloudFront"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 350,
+    "to": 355,
+    "topic": "Offline transfers",
+    "module": 10,
+    "keywords": [
+      "Snowball Edge",
+      "offline transfer",
+      "Snow Family"
+    ],
+    "note": "Snow eligibility changed. See the lifecycle notes."
+  },
+  {
+    "from": 356,
+    "to": 361,
+    "topic": "Specialized file systems",
+    "module": 5,
+    "keywords": [
+      "FSx for Windows File Server",
+      "Lustre",
+      "ONTAP",
+      "OpenZFS"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 362,
+    "to": 368,
+    "topic": "Hybrid storage protocols",
+    "module": 5,
+    "keywords": [
+      "Storage Gateway",
+      "File Gateway",
+      "Volume Gateway",
+      "Tape Gateway"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 369,
+    "to": 374,
+    "topic": "File synchronization",
+    "module": 10,
+    "keywords": [
+      "Transfer Family",
+      "DataSync",
+      "SFTP",
+      "NFS",
+      "SMB"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 375,
+    "to": 384,
+    "topic": "Queue-based integration",
+    "module": 7,
+    "keywords": [
+      "SQS",
+      "standard queue",
+      "decoupling",
+      "consumer"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 385,
+    "to": 393,
+    "topic": "Queue delivery and backpressure",
+    "module": 7,
+    "keywords": [
+      "SQS",
+      "visibility timeout",
+      "long polling",
+      "FIFO",
+      "backpressure"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 394,
+    "to": 404,
+    "topic": "Topic fan-out",
+    "module": 7,
+    "keywords": [
+      "SNS",
+      "SQS",
+      "subscription filter",
+      "FIFO topic"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 405,
+    "to": 411,
+    "topic": "Streams and delivery",
+    "module": 9,
+    "keywords": [
+      "Kinesis Data Streams",
+      "partition key",
+      "Data Firehose"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 412,
+    "to": 413,
+    "topic": "Broker-compatible messaging",
+    "module": 7,
+    "keywords": [
+      "Amazon MQ",
+      "ActiveMQ",
+      "RabbitMQ"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 414,
+    "to": 425,
+    "topic": "Container orchestration",
+    "module": 3,
+    "keywords": [
+      "Docker",
+      "ECS",
+      "Fargate",
+      "task role",
+      "execution role",
+      "EFS"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 426,
+    "to": 432,
+    "topic": "Elastic container services",
+    "module": 3,
+    "keywords": [
+      "service autoscaling",
+      "capacity provider",
+      "EventBridge"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 433,
+    "to": 437,
+    "topic": "Registries and Kubernetes",
+    "module": 3,
+    "keywords": [
+      "ECR",
+      "EKS",
+      "managed node group",
+      "container storage"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 438,
+    "to": 454,
+    "topic": "Event-triggered compute",
+    "module": 3,
+    "keywords": [
+      "Lambda",
+      "event source",
+      "duration",
+      "concurrency",
+      "SnapStart"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 455,
+    "to": 460,
+    "topic": "Edge functions",
+    "module": 11,
+    "keywords": [
+      "CloudFront Functions",
+      "Lambda@Edge",
+      "viewer request"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 461,
+    "to": 465,
+    "topic": "Functions in private networks",
+    "module": 7,
+    "keywords": [
+      "Lambda",
+      "RDS Proxy",
+      "RDS events"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 466,
+    "to": 477,
+    "topic": "Key-based access and data lifecycle",
+    "module": 6,
+    "keywords": [
+      "partition key",
+      "sort key",
+      "DAX",
+      "Streams",
+      "global tables",
+      "TTL",
+      "backup",
+      "export"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 478,
+    "to": 484,
+    "topic": "API integration and orchestration",
+    "module": 7,
+    "keywords": [
+      "API Gateway",
+      "endpoint type",
+      "Step Functions"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 485,
+    "to": 490,
+    "topic": "Application identity",
+    "module": 2,
+    "keywords": [
+      "Cognito",
+      "user pool",
+      "identity pool",
+      "DynamoDB leading keys"
+    ],
+    "note": "Page 490 illustrates a DynamoDB leading-key condition referencing a Cognito identity."
+  },
+  {
+    "from": 491,
+    "to": 497,
+    "topic": "Serverless mobile APIs",
+    "module": 7,
+    "keywords": [
+      "API Gateway",
+      "Lambda",
+      "DynamoDB",
+      "Cognito",
+      "caching"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 498,
+    "to": 505,
+    "topic": "Global serverless applications",
+    "module": 11,
+    "keywords": [
+      "CloudFront",
+      "OAC",
+      "DynamoDB global tables",
+      "event notification"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 506,
+    "to": 508,
+    "topic": "Service decomposition",
+    "module": 7,
+    "keywords": [
+      "microservice",
+      "service discovery",
+      "decoupling"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 509,
+    "to": 512,
+    "topic": "Offloading versioned downloads",
+    "module": 11,
+    "keywords": [
+      "CloudFront",
+      "edge cache"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 513,
+    "to": 526,
+    "topic": "Database workload selection",
+    "module": 6,
+    "keywords": [
+      "RDS",
+      "Aurora",
+      "ElastiCache",
+      "DynamoDB",
+      "DocumentDB",
+      "Neptune",
+      "Keyspaces",
+      "Timestream"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 527,
+    "to": 535,
+    "topic": "SQL queries and warehouses",
+    "module": 9,
+    "keywords": [
+      "Athena",
+      "partition pruning",
+      "Redshift",
+      "Spectrum"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 536,
+    "to": 544,
+    "topic": "Search, distributed jobs and dashboards",
+    "module": 9,
+    "keywords": [
+      "OpenSearch",
+      "EMR",
+      "AWS Quick Sight"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 545,
+    "to": 551,
+    "topic": "Cataloging and governing a lake",
+    "module": 9,
+    "keywords": [
+      "Glue",
+      "Parquet",
+      "Data Catalog",
+      "Lake Formation"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 552,
+    "to": 559,
+    "topic": "Streaming pipelines",
+    "module": 9,
+    "keywords": [
+      "Managed Service for Apache Flink",
+      "MSK",
+      "Kinesis",
+      "ingestion"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 560,
+    "to": 574,
+    "topic": "Pretrained APIs and model development",
+    "module": 12,
+    "keywords": [
+      "Rekognition",
+      "Transcribe",
+      "Polly",
+      "Translate",
+      "Lex",
+      "Connect",
+      "Comprehend",
+      "SageMaker AI",
+      "Kendra",
+      "Personalize",
+      "Textract"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 575,
+    "to": 594,
+    "topic": "Metrics, logs and alarms",
+    "module": 8,
+    "keywords": [
+      "CloudWatch",
+      "metric stream",
+      "Logs Insights",
+      "subscription filter",
+      "agent",
+      "composite alarm",
+      "EC2 recovery"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 595,
+    "to": 599,
+    "topic": "Routing events",
+    "module": 7,
+    "keywords": [
+      "EventBridge",
+      "schema registry",
+      "cross-account event bus"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 600,
+    "to": 611,
+    "topic": "Service telemetry and audit",
+    "module": 8,
+    "keywords": [
+      "Container Insights",
+      "CloudTrail",
+      "management events",
+      "data events"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 612,
+    "to": 618,
+    "topic": "Configuration history",
+    "module": 8,
+    "keywords": [
+      "Config",
+      "remediation",
+      "CloudTrail",
+      "CloudWatch"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 619,
+    "to": 626,
+    "topic": "Organization-wide policies",
+    "module": 2,
+    "keywords": [
+      "Organizations",
+      "organizational unit",
+      "SCP",
+      "tag policy"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 627,
+    "to": 637,
+    "topic": "Fine-grained policy evaluation",
+    "module": 2,
+    "keywords": [
+      "IAM conditions",
+      "PrincipalOrgID",
+      "resource-based policy",
+      "permissions boundary",
+      "explicit deny"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 638,
+    "to": 645,
+    "topic": "Workforce federation",
+    "module": 2,
+    "keywords": [
+      "IAM Identity Center",
+      "permission set",
+      "Active Directory",
+      "Directory Service"
+    ],
+    "note": "Page 639 shows workforce portal sign-in and account selection."
+  },
+  {
+    "from": 646,
+    "to": 647,
+    "topic": "Multi-account governance",
+    "module": 8,
+    "keywords": [
+      "Control Tower",
+      "preventive controls",
+      "detective controls"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 648,
+    "to": 663,
+    "topic": "Encryption and key policies",
+    "module": 2,
+    "keywords": [
+      "KMS",
+      "client-side encryption",
+      "TLS",
+      "key policy",
+      "multi-Region key"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 664,
+    "to": 669,
+    "topic": "Configuration and credentials",
+    "module": 2,
+    "keywords": [
+      "Parameter Store",
+      "SecureString",
+      "Secrets Manager"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 670,
+    "to": 681,
+    "topic": "Certificates and HSMs",
+    "module": 2,
+    "keywords": [
+      "ACM",
+      "TLS",
+      "SNI",
+      "CloudHSM"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 682,
+    "to": 691,
+    "topic": "Web-layer and DDoS protection",
+    "module": 2,
+    "keywords": [
+      "WAF",
+      "Shield",
+      "Firewall Manager",
+      "Network Firewall"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 692,
+    "to": 696,
+    "topic": "Threat detection and classification",
+    "module": 2,
+    "keywords": [
+      "GuardDuty",
+      "Inspector",
+      "Macie"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 697,
+    "to": 708,
+    "topic": "Address space and subnets",
+    "module": 4,
+    "keywords": [
+      "VPC",
+      "CIDR",
+      "subnet mask",
+      "local route",
+      "reserved address"
+    ],
+    "note": "Page 706 starts with an empty VPC in one Region."
+  },
+  {
+    "from": 709,
+    "to": 720,
+    "topic": "Internet access and translation",
+    "module": 4,
+    "keywords": [
+      "internet gateway",
+      "bastion",
+      "NAT instance",
+      "zonal NAT gateway",
+      "regional NAT gateway"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 721,
+    "to": 728,
+    "topic": "Stateful and stateless controls",
+    "module": 4,
+    "keywords": [
+      "security group",
+      "NACL",
+      "ephemeral port",
+      "return traffic"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 729,
+    "to": 736,
+    "topic": "VPC and service connectivity",
+    "module": 4,
+    "keywords": [
+      "peering",
+      "non-transitive",
+      "PrivateLink",
+      "gateway endpoint",
+      "interface endpoint"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 737,
+    "to": 742,
+    "topic": "Observing network flows",
+    "module": 4,
+    "keywords": [
+      "VPC Flow Logs",
+      "ACCEPT",
+      "REJECT",
+      "interface"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 743,
+    "to": 753,
+    "topic": "Hybrid links and failure domains",
+    "module": 4,
+    "keywords": [
+      "Site-to-Site VPN",
+      "Direct Connect",
+      "virtual interface",
+      "Direct Connect gateway",
+      "redundancy"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 754,
+    "to": 759,
+    "topic": "Transit and packet observation",
+    "module": 4,
+    "keywords": [
+      "Transit Gateway",
+      "ECMP",
+      "traffic mirroring"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 760,
+    "to": 764,
+    "topic": "IPv6 and outbound routing",
+    "module": 4,
+    "keywords": [
+      "IPv6",
+      "dual stack",
+      "egress-only internet gateway"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 765,
+    "to": 767,
+    "topic": "Connectivity review",
+    "module": 4,
+    "keywords": [
+      "CIDR",
+      "subnet",
+      "NAT",
+      "peering",
+      "Direct Connect"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 768,
+    "to": 771,
+    "topic": "Network transfer costs",
+    "module": 13,
+    "keywords": [
+      "data transfer",
+      "gateway endpoint",
+      "NAT gateway costs"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 772,
+    "to": 774,
+    "topic": "Managed traffic inspection",
+    "module": 4,
+    "keywords": [
+      "Network Firewall",
+      "inspection subnet"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 775,
+    "to": 785,
+    "topic": "Recovery strategies and targets",
+    "module": 10,
+    "keywords": [
+      "RPO",
+      "RTO",
+      "pilot light",
+      "warm standby",
+      "active-active",
+      "AWS Elastic Disaster Recovery"
+    ],
+    "note": "The timeline on p. 777 separates the data-loss and recovery-time windows."
+  },
+  {
+    "from": 786,
+    "to": 792,
+    "topic": "Moving databases",
+    "module": 10,
+    "keywords": [
+      "DMS",
+      "CDC",
+      "schema conversion",
+      "Aurora migration"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 793,
+    "to": 801,
+    "topic": "Hybrid migration and recovery",
+    "module": 10,
+    "keywords": [
+      "AWS Backup",
+      "Vault Lock",
+      "Application Discovery Service",
+      "Transform MGN",
+      "VMware Cloud on AWS"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 802,
+    "to": 808,
+    "topic": "Fan-out and managed integrations",
+    "module": 7,
+    "keywords": [
+      "Lambda",
+      "SNS",
+      "SQS",
+      "EventBridge",
+      "API Gateway"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 809,
+    "to": 809,
+    "topic": "Choosing a cache location",
+    "module": 6,
+    "keywords": [
+      "ElastiCache",
+      "API Gateway",
+      "CloudFront"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 810,
+    "to": 814,
+    "topic": "Layered traffic defense",
+    "module": 2,
+    "keywords": [
+      "NACL",
+      "WAF",
+      "CloudFront",
+      "ALB",
+      "NLB"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 815,
+    "to": 823,
+    "topic": "HPC and recovery",
+    "module": 3,
+    "keywords": [
+      "HPC",
+      "EFA",
+      "placement group",
+      "Batch",
+      "Auto Scaling",
+      "EC2 recovery"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 824,
+    "to": 829,
+    "topic": "Declarative infrastructure",
+    "module": 8,
+    "keywords": [
+      "CloudFormation",
+      "stack",
+      "service role",
+      "Infrastructure Composer"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 830,
+    "to": 831,
+    "topic": "Email and engagement",
+    "module": 12,
+    "keywords": [
+      "SES",
+      "Pinpoint",
+      "AWS End User Messaging"
+    ],
+    "note": "Pinpoint reached end of support in October 2026."
+  },
+  {
+    "from": 832,
+    "to": 836,
+    "topic": "Fleet management",
+    "module": 8,
+    "keywords": [
+      "Systems Manager",
+      "Session Manager",
+      "Run Command",
+      "Patch Manager",
+      "Automation"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 837,
+    "to": 842,
+    "topic": "Cost forecasts and anomalies",
+    "module": 13,
+    "keywords": [
+      "Cost Explorer",
+      "Savings Plans",
+      "Cost Anomaly Detection"
+    ],
+    "note": "Screenshots show billing breakdowns, hourly granularity and forecasting."
+  },
+  {
+    "from": 843,
+    "to": 847,
+    "topic": "On-premises and batch workloads",
+    "module": 3,
+    "keywords": [
+      "Outposts",
+      "Batch",
+      "Lambda"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 848,
+    "to": 849,
+    "topic": "Managed SaaS integration",
+    "module": 7,
+    "keywords": [
+      "AppFlow",
+      "data transfer"
+    ],
+    "note": "Page 849 places AppFlow between SaaS sources and supported destinations."
+  },
+  {
+    "from": 850,
+    "to": 850,
+    "topic": "Front-end delivery",
+    "module": 12,
+    "keywords": [
+      "Amplify"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 851,
+    "to": 851,
+    "topic": "Scheduling compute capacity",
+    "module": 13,
+    "keywords": [
+      "Instance Scheduler",
+      "scheduling"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 852,
+    "to": 858,
+    "topic": "Architectural review",
+    "module": 1,
+    "keywords": [
+      "Well-Architected Framework",
+      "Well-Architected Tool",
+      "Trusted Advisor"
+    ],
+    "note": "Source topic inventory. Consult the traceability report for implemented lesson coverage."
+  },
+  {
+    "from": 859,
+    "to": 874,
+    "topic": "Exam logistics and career paths",
+    "module": 0,
+    "keywords": [
+      "study strategy",
+      "exam logistics",
+      "career paths"
+    ],
+    "note": "Administrative or orientation material."
+  },
+  {
+    "from": 875,
+    "to": 876,
+    "topic": "Course completion",
+    "module": 0,
+    "keywords": [
+      "closing material"
+    ],
+    "note": "Administrative or orientation material."
+  }
+]

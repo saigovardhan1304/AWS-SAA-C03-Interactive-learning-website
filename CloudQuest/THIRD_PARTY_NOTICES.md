@@ -1,0 +1,1 @@
+The interface uses Lucide icons. See assets/LUCIDE-LICENSE.txt. Isometric illustrations and scenarios were created for CloudQuest. AWS service names and trademarks belong to their owners. The personal study deck and its illustrations are excluded.

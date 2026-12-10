@@ -1,0 +1,4 @@
+# Coverage and limitations
+The 13 modules group related services into lessons. The source deck is indexed by topic range. Individual screenshot labels, visual connectors and every slide detail were not transcribed. The exam guide is non-exhaustive. Local mock forms are original study exercises with raw scoring, without official calibration or hidden pilot questions.
+Walkthroughs highlight authored steps. The city opens district service lists. Some games have small fixed scenario sets; advanced topology editing uses JSON. The planner schedules suggested activities and remaining lessons; it does not model individual learning speed. CloudMentor is local retrieval. Progress is browser-specific. Daily/weekly challenge campaigns, a dedicated animation for every architecture, a fully graphical arbitrary network editor and optional audio are outside this edition.
+See SIMULATOR_RULES.md for packet and architecture assumptions.
